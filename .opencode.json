@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pdf-gen-rust": {
+      "command": "C:\\Users\\leandro\\Documents\\DEV\\pdf-gen-rust\\target\\release\\pdf-gen-rust.exe",
+      "args": [],
+      "type": "stdio",
+      "env": []
+    }
+  }
+}

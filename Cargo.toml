@@ -1,0 +1,12 @@
+[package]
+name = "pdf-gen-rust"
+version = "1.0.0"
+edition = "2024"
+description = "ISO-standard PDF document generator — MCP server for Rotating Tor Proxy"
+authors = ["Leandro Freitas"]
+
+[dependencies]
+genpdf = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
